@@ -83,7 +83,7 @@ export default function Contact() {
           aria-label={headline}
         >
           {Array.from(headline).map((ch, i) => (
-            <span key={i} className="inline-block overflow-hidden align-bottom">
+            <span key={i} className="inline-block overflow-hidden align-bottom pb-[0.2em] -mb-[0.2em]">
               <span className="reveal-char inline-block">
                 {ch === " " ? " " : ch}
               </span>
@@ -127,11 +127,12 @@ export default function Contact() {
             </div>
             <p className="reveal mt-4 font-mono text-[13px]" style={{ color: "var(--bone)" }}>
               Entrepreneuria Design Studio<br />
-              101 W Market Street<br />
-              York, Pennsylvania 17401
+              109 Tabor Drive<br />
+              Eatonton, GA 31024<br />
+              706-466-0250
             </p>
             <p className="reveal mt-4 font-mono text-[11px] uppercase tracking-[0.22em]" style={{ color: "var(--iridescent-c)" }}>
-              Currently booking Spring 2026
+              Currently booking Fall 2026
             </p>
           </Reveal>
         </div>

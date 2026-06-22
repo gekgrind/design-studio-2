@@ -33,7 +33,7 @@ export default function Footer() {
             </p>
           </div>
 
-          <nav className="col-span-6 md:col-span-2 font-mono text-[11px] uppercase tracking-[0.22em] space-y-2" aria-label="Footer">
+          <nav className="col-span-6 md:col-span-3 font-mono text-[11px] uppercase tracking-[0.22em] flex flex-col items-start gap-2" aria-label="Footer">
             <a className="block link-u cursor-pointer" href="#work">Featured work</a>
             <a className="block link-u cursor-pointer" href="#services">Services</a>
             <a className="block link-u cursor-pointer" href="#process">Process</a>
@@ -41,22 +41,18 @@ export default function Footer() {
             <a className="block link-u cursor-pointer" href="#contact">Contact</a>
           </nav>
 
-          <div className="col-span-6 md:col-span-2 font-mono text-[11px] uppercase tracking-[0.22em] space-y-2">
-            <a className="block link-u cursor-pointer" href="https://instagram.com/" target="_blank" rel="noreferrer noopener">Instagram</a>
-            <a className="block link-u cursor-pointer" href="https://www.linkedin.com/" target="_blank" rel="noreferrer noopener">LinkedIn</a>
-            <a className="block link-u cursor-pointer" href="https://read.cv/" target="_blank" rel="noreferrer noopener">Read.cv</a>
-          </div>
-
-          <div className="col-span-12 md:col-span-3 font-mono text-[11px] uppercase tracking-[0.22em] md:text-right" style={{ color: "var(--bone)" }}>
-            <div>York, Pennsylvania</div>
-            <div className="mt-1" style={{ color: "var(--mist)" }}>Booking Spring 2026</div>
+          <div className="col-span-12 md:col-span-4 font-mono text-[11px] uppercase tracking-[0.22em] md:text-right" style={{ color: "var(--bone)" }}>
+            <div>109 Tabor Drive</div>
+            <div>Eatonton, GA 31024</div>
+            <div className="mt-2">706-466-0250</div>
+            <div className="mt-2" style={{ color: "var(--mist)" }}>Booking Fall 2026</div>
           </div>
         </div>
 
         <div className="mt-14 flex flex-col md:flex-row items-start md:items-end justify-between gap-3 font-mono text-[10px] uppercase tracking-[0.22em]">
           <span>© {year} Entrepreneuria Design Studio. All rights, all rooms.</span>
           <span style={{ color: "var(--iridescent-c)" }}>
-            Made carefully · &nbsp;Lake Oconee&apos;s waiting.
+            Made carefully.
           </span>
         </div>
       </div>

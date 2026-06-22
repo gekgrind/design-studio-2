@@ -5,21 +5,21 @@ import Reveal from "./Reveal";
 const testimonials = [
   {
     quote:
-      "I'd been pricing studios for nine months. Misti was the only one who asked to sit at our front desk for an afternoon before quoting. We bought that day.",
-    person: "Megan A.",
-    role: "Founder · Indulge Salon",
+      "Misti asked questions & listened to our issues and concerns until she had a good understanding of what we needed then she delivered exactly what she promised. The entire experience was smooth & stress free.",
+    person: "Mark Howell",
+    role: "Project Manager · MWH Construction",
   },
   {
     quote:
-      "Our last site was beautiful and didn't sell anything. This one is beautiful and also reads new-guest, gift-card, membership, and rebook flows like the front-of-house actually thinks about them.",
-    person: "Hannah V.",
-    role: "Owner · Roseheart Beauty Bar",
+      "Design Studio's attention to detail is unmatched. From our first meeting through the launch everything was perfectly planned & executed. Very thorough and efficient process. Delivered an agency-grade site ahead of schedule. Very impressed and would love to work with them again on future projects.",
+    person: "Mary Houston",
+    role: "Owner · 365 Works",
   },
   {
     quote:
-      "What I didn't expect: the photography day was the most fun our team had had in years. They direct it like a magazine shoot, not a content batch.",
-    person: "Camille T.",
-    role: "Creative Director · Vela Color House",
+      "Such a pleasure to work with. Extremely knowledgeable & built a site better than anything we could have imagined when we started the process. Extremely responsive, professional, and courteous. Will recommend Misti to colleagues and friends that need her skills.",
+    person: "Brett Everett",
+    role: "Founder · SoloSystems",
   },
 ];
 
@@ -52,24 +52,41 @@ export default function Trust() {
 
         {/* Three quotes — editorial column treatment */}
         <div className="grid grid-cols-12 gap-6 md:gap-10">
-          {testimonials.map((t, i) => (
-            <Reveal key={t.person} className="col-span-12 md:col-span-4 rule pt-8">
-              <span className="reveal font-mono text-[10px] uppercase tracking-[0.22em]" style={{ color: "var(--claret)" }}>
-                Reference · 0{i + 1}
-              </span>
-              <blockquote
-                className="reveal mt-6 font-display"
-                style={{ fontSize: "clamp(22px, 1.9vw, 28px)", lineHeight: 1.18, color: "var(--ink)" }}
-              >
-                <span className="font-display-italic" style={{ color: "var(--graphite)" }}>“</span>
-                {t.quote}
-                <span className="font-display-italic" style={{ color: "var(--graphite)" }}>”</span>
-              </blockquote>
-              <div className="reveal mt-6 font-mono text-[11px] uppercase tracking-[0.22em]" style={{ color: "var(--graphite)" }}>
-                {t.person} <span style={{ color: "var(--claret)" }}>·</span> {t.role}
-              </div>
-            </Reveal>
-          ))}
+          {testimonials.map((t, i) => {
+            const hasContent = t.quote && t.person;
+            return (
+              <Reveal key={i} className="col-span-12 md:col-span-4 rule pt-8">
+                <span className="reveal font-mono text-[10px] uppercase tracking-[0.22em]" style={{ color: "var(--claret)" }}>
+                  Reference · 0{i + 1}
+                </span>
+                <blockquote
+                  className="reveal mt-6 font-display"
+                  style={{ fontSize: "clamp(22px, 1.9vw, 28px)", lineHeight: 1.18, color: "var(--ink)" }}
+                >
+                  {hasContent ? (
+                    <>
+                      <span className="font-display-italic" style={{ color: "var(--graphite)" }}>“</span>
+                      {t.quote}
+                      <span className="font-display-italic" style={{ color: "var(--graphite)" }}>”</span>
+                    </>
+                  ) : (
+                    <span className="font-display-italic" style={{ color: "var(--graphite)" }}>
+                      Reserved for a real client quote.
+                    </span>
+                  )}
+                </blockquote>
+                <div className="reveal mt-6 font-mono text-[11px] uppercase tracking-[0.22em]" style={{ color: "var(--graphite)" }}>
+                  {hasContent ? (
+                    <>
+                      {t.person} <span style={{ color: "var(--claret)" }}>·</span> {t.role}
+                    </>
+                  ) : (
+                    <span style={{ color: "var(--claret)" }}>Coming soon</span>
+                  )}
+                </div>
+              </Reveal>
+            );
+          })}
         </div>
 
         {/* Guarantees — three column promise */}

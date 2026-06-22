@@ -26,7 +26,7 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://entrepreneuria.studio"),
+  metadataBase: new URL("https://design-studio.entrepreneuria.io"),
   title: {
     default: "Entrepreneuria Design Studio — Websites for salons that have outgrown their template",
     template: "%s · Entrepreneuria Design Studio",

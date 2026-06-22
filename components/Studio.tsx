@@ -22,9 +22,9 @@ export default function Studio() {
             </h2>
 
             <p className="reveal mt-8" style={{ color: "var(--graphite)", maxWidth: "44ch", lineHeight: 1.65 }}>
-              I&apos;m Misti — I started Entrepreneuria after a decade of building marketing systems
-              inside salons and beauty brands. The studio is two of us full-time and a tight circle of
-              photographers, copy editors, and engineers we bring in by name.
+              I&apos;m Misti — I built my first website in 2005 at a consulting firm in Memphis,
+              where building the site was usually the smallest part of the engagement. Two decades
+              on, the tools have changed completely; the shape of the work hasn&apos;t.
             </p>
 
             <p className="reveal mt-5" style={{ color: "var(--graphite)", maxWidth: "44ch", lineHeight: 1.65 }}>
@@ -39,7 +39,7 @@ export default function Studio() {
                   Based
                 </div>
                 <div className="font-display mt-1" style={{ fontSize: 22 }}>
-                  York, Pennsylvania
+                  Eatonton, Georgia
                 </div>
               </div>
               <div>
@@ -47,7 +47,7 @@ export default function Studio() {
                   Founded
                 </div>
                 <div className="font-display mt-1" style={{ fontSize: 22 }}>
-                  2021
+                  2026
                 </div>
               </div>
               <div>
@@ -110,7 +110,7 @@ export default function Studio() {
 
                 <div className="font-mono text-[10px] uppercase tracking-[0.22em] flex items-center justify-between" style={{ color: "var(--mist)" }}>
                   <span>Entrepreneuria</span>
-                  <span>York / PA</span>
+                  <span>Eatonton / GA</span>
                 </div>
               </div>
               <div className="absolute inset-3 md:inset-4 pointer-events-none" style={{ border: "1px solid rgba(236,230,220,0.18)" }} />

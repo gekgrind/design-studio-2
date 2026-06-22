@@ -115,10 +115,10 @@ export default function Services() {
               className="reveal font-display"
               style={{ fontSize: "clamp(24px, 2.4vw, 34px)", lineHeight: 1.15 }}
             >
-              <span className="font-display-italic" style={{ color: "var(--mist)" }}>From — </span>
-              $18k for a single-location website. <br />
+              <span className="font-display-italic" style={{ color: "var(--mist)" }}>Projects come in </span>
+              two shapes — a focused website, <br />
               <span style={{ color: "var(--mist)" }}>
-                Full systems engagements begin at $42k.
+                or the full studio engagement.
               </span>
             </p>
           </div>

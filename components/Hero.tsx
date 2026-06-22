@@ -86,9 +86,9 @@ export default function Hero() {
       <div className="wrap relative z-10 flex flex-col h-[100svh] pt-28 md:pt-32 pb-12 md:pb-16">
         {/* Top meta row */}
         <div className="hero-meta flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.22em] opacity-90">
-          <span style={{ color: "var(--mist)" }}>Est. 2021 · A boutique studio</span>
+          <span style={{ color: "var(--mist)" }}>Est. 2026 · A boutique studio</span>
           <span className="hidden md:inline" style={{ color: "var(--mist)" }}>
-            Available — Spring &apos;26 cohort
+            Available — Fall &apos;26 cohort
           </span>
         </div>
 
